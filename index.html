@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dîner Gala de l'Excellence - 3ème Édition</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="announcement-bar">
+        <div class="announcement-content">
+            <span class="announcement-pulse"></span>
+            <span class="announcement-text">Places limitées • Réserve ton billet avant le 28 novembre</span>
+        </div>
+    </div>
+
+    <div class="countdown-wrapper">
+        <div class="container">
+            <div class="countdown" aria-live="polite">
+                <div class="countdown-item">
+                    <span class="countdown-value" id="countdown-days">00</span>
+                    <span class="countdown-label">Jours</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="countdown-hours">00</span>
+                    <span class="countdown-label">Heures</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="countdown-minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="countdown-seconds">00</span>
+                    <span class="countdown-label">Secondes</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="logo-container">
+                <div class="laurel-wreath">
+                    <img src="img/logo-Diner-Gala-Esther-Boua.png" alt="Gala Logo">
+                </div>
+            </div>
+            
+            <h1 class="main-title">Dîner Gala de l'Excellence</h1>
+            
+            <div class="event-info-card">
+                <div class="info-row">
+                    <span class="label">VENDREDI</span>
+                    <span class="value">28 NOVEMBRE</span>
+                </div>
+                <div class="info-row">
+                    <span class="label">HEURE DE PARIS</span>
+                    <span class="value">20H À 00H</span>
+                </div>
+                <div class="info-row location">
+                    <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
+                    <div>
+                        <div class="venue-name">BATEAU</div>
+                        <div class="venue-detail">LE DIAMANT BLEU</div>
+                        <div class="venue-city">À PARIS</div>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="cta-button" onclick="scrollToReservation()">
+                RÉSERVER MON BILLET
+            </button>
+        </div>
+    </section>
+
+    <!-- Boat Experience Section -->
+    <section class="boat-section">
+        <div class="boat-image-container">
+            <div class="boat-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="section-content">
+                <h2 class="section-title">28 NOVEMBRE</h2>
+                <p class="section-subtitle">Réserve ton billet avant qu'il ne soit trop tard !</p>
+                <p class="section-description">
+                    LE GALA APPROCHE...
+                </p>
+                <p class="highlight-text">
+                    Es-tu prêt à vivre une soirée qui peut transformer ton parcours entrepreneurial ?
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Networking Section -->
+    <section class="networking-section">
+        <div class="networking-background"></div>
+        <div class="container">
+            <h2 class="section-title" style="color: #8B1538;">APÉRO NETWORKING</h2>
+            <p class="networking-subtitle">Connecte-toi avec des entrepreneurs inspirants !</p>
+            <div class="networking-content">
+                <p class="networking-description">
+                    Profite d'un moment exclusif pour réseauter et t'inspirer avant le dîner.
+                </p>
+                <div class="networking-highlight">
+                    PLACES LIMITÉES !
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speakers Section -->
+    <section class="speakers-section">
+        <div class="container">
+            <h2 class="section-title" style="color: #8B1538;">NOS INVITÉS D'HONNEUR</h2>
+            <div class="speakers-grid">
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">ESTHER BOUA</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">STANISLAS ZÉZÉ</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">JEANNE ZÉZÉ</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">NABOU FALL</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">JEAN YVES BRAGBO</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">JUSTE CRÉPIN GONDO</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">JOHN JAY</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">CLAUDY SIAR</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">PASCALINE KAMOKOUE</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">JULIANA ONDO</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">SONINE HENRY</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">VALÈRE BELIAS</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">PACÔME KIPRE</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">CHANTAL TAÏBA</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">TANGUY DE BANGUI</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">CHRISTELLE JACKSON</h3>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-photo"></div>
+                    <h3 class="speaker-name">MAÎTRE DIMITRI BOUGEARD</h3>
+                </div>
+            </div>
+            
+            <div class="ambassadors-section">
+                <h3 class="ambassadors-title">Ambassadeurs Présents</h3>
+                <div class="ambassadors-grid">
+                    <div class="ambassador-card">
+                        <div class="ambassador-photo"></div>
+                        <h4 class="ambassador-name">S.E.M. MAURICE BANDAMAN</h4>
+                        <p class="ambassador-title">Ambassadeur de Côte d'Ivoire en France</p>
+                    </div>
+                    <div class="ambassador-card">
+                        <div class="ambassador-photo"></div>
+                        <h4 class="ambassador-name">S.E.M. SENKOUN SYLLA</h4>
+                        <p class="ambassador-title">Ambassadeur de Guinée en France</p>
+                    </div>
+                    <div class="ambassador-card">
+                        <div class="ambassador-photo"></div>
+                        <h4 class="ambassador-name">S.E.M. FLAVIEN MBATA</h4>
+                        <p class="ambassador-title">Ambassadeur de la République du Congo en France</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation-section" id="reservation">
+        <div class="container">
+            <div class="reservation-content">
+                <h2 class="section-title">RÉSERVE TON BILLET</h2>
+                <p class="reservation-text">
+                    Une soirée exceptionnelle t'attend pour développer ton réseau et t'inspirer
+                </p>
+                <a href="https://www.billetweb.fr/diner-gala-de-lexcellence-2025-3e-edition-esther-boua-consulting" class="cta-button cta-button-light" id="reservation-button" target="_blank" rel="noopener noreferrer">
+                    JE RÉSERVE MAINTENANT
+                </a>
+                <p class="reservation-warning">
+                    ⚠️ Places limitées - Ne manque pas cette opportunité unique !
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">
+                <div class="logo-container">
+                    <div class="laurel-wreath-large">
+                        <img src="img/Logo-EBC.png" alt="Gala Logo">
+                    </div>
+                </div>
+                <p class="footer-tagline">Conseil et Formation en Investissement Immobilier</p>
+            </div>
+            <div class="footer-social">
+                <a href="mailto:contact@estherboua-consulting.com" aria-label="mailto" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="tel:0022899863735" class="social-link">
+                    <i class="fas fa-phone"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+            <p class="footer-copyright">
+                © 2025 Esther Boua Consulting - Tous droits réservés
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
